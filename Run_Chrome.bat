@@ -1,0 +1,1 @@
+pytest -v -s --html=HTMLReports/myreport.html --alluredir="G:\Python Selenium Practice\pythonProject1\allure-results" TestCases/test_login.py --browser chrome
